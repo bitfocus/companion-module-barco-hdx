@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "barco-hdx",
+	"name": "barco-hdx",
+	"shortname": "HDX",
+	"description": "Controls Barco HDX and HDF projectors",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-barco-hdx.git",
+	"bugs": "https://github.com/bitfocus/companion-module-barco-hdx/issues",
+	"maintainers": [
+		{
+			"name": "Jeffrey Davidsz",
+			"email": "jeffrey.davidsz@vicreo.eu"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Barco",
+	"products": ["HDX", "HDF"],
+	"keywords": ["Projector"]
+}
